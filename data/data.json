@@ -1,8 +1,19 @@
 {
-  "fwefw": {
-    "merke": "ww",
-    "modell": "wfw",
-    "kilometeravstand": "wefw",
-    "biltype": "wefe"
+  "registrerte_biler": {
+    "we": {
+      "merke": "wewe",
+      "modell": "e",
+      "kilometeravstand": "we",
+      "biltype": "w"
+    }
+  },
+  "lante_biler": {
+    "Ansatt : Leon": {
+      "merke": "wewe",
+      "modell": "e",
+      "kilometeravstand": "we",
+      "biltype": "w"
+    },
+    "periode": "2026-02-02 - 2027-02-02"
   }
 }

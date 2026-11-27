@@ -1,0 +1,13 @@
+from utlan_bil import utlan_bil_system
+from lagring import save
+
+while True:
+    kommando = input("Skriv 1 for registrer bil og 2 for å låne bil")
+    
+    match kommando:
+        case "1":
+            utlan_bil_system.registrerbil()
+            save()
+        case "2":
+            utlan_bil_system.lan_ut_bil()
+            save()
