@@ -1,19 +1,36 @@
 {
   "registrerte_biler": {
-    "we": {
-      "merke": "wewe",
-      "modell": "e",
-      "kilometeravstand": "we",
-      "biltype": "w"
+    "AS": {
+      "merke": "SFW",
+      "modell": "E",
+      "kilometeravstand": "2  KM",
+      "biltype": "ew"
+    },
+    "AB": {
+      "merke": "EWF",
+      "modell": "WE",
+      "kilometeravstand": "23  KM",
+      "biltype": "we"
     }
   },
   "lante_biler": {
-    "Ansatt : Leon": {
-      "merke": "wewe",
-      "modell": "e",
-      "kilometeravstand": "we",
-      "biltype": "w"
+    "AS": {
+      "ansatt_len": {
+        "merke": "SFW",
+        "modell": "E",
+        "kilometeravstand": "2  KM",
+        "biltype": "ew"
+      },
+      "periode": "2032-02-03 - 2032-02-03"
     },
-    "periode": "2026-02-02 - 2027-02-02"
+    "AB": {
+      "ansatt_sfw": {
+        "merke": "EWF",
+        "modell": "WE",
+        "kilometeravstand": "23  KM",
+        "biltype": "we"
+      },
+      "periode": "2323-02-02 - 2323-02-02"
+    }
   }
 }
