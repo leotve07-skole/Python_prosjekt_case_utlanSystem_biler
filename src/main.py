@@ -4,7 +4,7 @@ from lagring import save, load
 load()
 
 while True:
-    kommando = input("Skriv 1 for registrer bil og 2 for å låne bil")
+    kommando = input("Skriv 1 for registrer bil og 2 for å låne bil og 3 for å lever tilbake bil")
     
     match kommando:
         case "1":
@@ -12,4 +12,7 @@ while True:
             save()
         case "2":
             utlan_bil_system.lan_ut_bil()
+            save()
+        case "3":
+            utlan_bil_system.lever_tilbake_bil()
             save()

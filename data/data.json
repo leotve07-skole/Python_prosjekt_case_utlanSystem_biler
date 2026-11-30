@@ -1,36 +1,31 @@
 {
   "registrerte_biler": {
-    "AS": {
-      "merke": "SFW",
-      "modell": "E",
-      "kilometeravstand": "2  KM",
-      "biltype": "ew"
-    },
-    "AB": {
-      "merke": "EWF",
-      "modell": "WE",
-      "kilometeravstand": "23  KM",
-      "biltype": "we"
+    "A": {
+      "merke": "A",
+      "modell": "A",
+      "kilometeravstand": "25 KM",
+      "biltype": "a",
+      "lane_historikk": {
+        "leon": "2026-02-02 - 2027-02-02",
+        "rewr": "2026-02-02 - 2026-02-02"
+      },
+      "lanes_av": "Bilen lanes av rewr. Fra dato 2026-02-02 - 2026-02-02"
     }
   },
   "lante_biler": {
-    "AS": {
-      "ansatt_len": {
-        "merke": "SFW",
-        "modell": "E",
-        "kilometeravstand": "2  KM",
-        "biltype": "ew"
+    "A": {
+      "ansatt_rewr": {
+        "merke": "A",
+        "modell": "A",
+        "kilometeravstand": "25 KM",
+        "biltype": "a",
+        "lane_historikk": {
+          "leon": "2026-02-02 - 2027-02-02",
+          "rewr": "2026-02-02 - 2026-02-02"
+        },
+        "lanes_av": "Bilen lanes av rewr. Fra dato 2026-02-02 - 2026-02-02"
       },
-      "periode": "2032-02-03 - 2032-02-03"
-    },
-    "AB": {
-      "ansatt_sfw": {
-        "merke": "EWF",
-        "modell": "WE",
-        "kilometeravstand": "23  KM",
-        "biltype": "we"
-      },
-      "periode": "2323-02-02 - 2323-02-02"
+      "periode": "2026-02-02 - 2026-02-02"
     }
   }
 }
