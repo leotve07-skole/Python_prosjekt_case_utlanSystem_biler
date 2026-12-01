@@ -1,39 +1,33 @@
 {
   "registrerte_biler": {
-    "A": {
-      "merke": "A",
-      "modell": "A",
-      "kilometeravstand": "25 KM",
-      "biltype": "a",
+    "afdsf23": {
+      "merke": "dsfaf",
+      "modell": "wfwe",
+      "kilometeravstand": "131 452 KM",
+      "biltype": "sfwfw",
+      "forbruk": 0.82,
       "lane_historikk": {
-        "leon": "2026-02-02 - 2027-02-02",
-        "rewr": "2026-02-02 - 2026-02-02"
+        "Leon": "2026-02-02 - 2027-02-02",
+        "wfwe": "2026-02-02 - 2027-02-02"
       },
-      "lanes_av": "Bilen lanes av rewr. Fra dato 2026-02-02 - 2026-02-02"
-    },
-    "FE": {
-      "merke": "WF",
-      "modell": "WF",
-      "kilometeravstand": "23 KM",
-      "biltype": "fwd",
-      "forbruk": 0.46,
-      "lane_historikk": {}
+      "lanes_av": "Bilen lanes av wfwe. Fra dato 2026-02-02 - 2027-02-02"
     }
   },
   "lante_biler": {
-    "A": {
-      "ansatt_rewr": {
-        "merke": "A",
-        "modell": "A",
-        "kilometeravstand": "25 KM",
-        "biltype": "a",
+    "afdsf23": {
+      "ansatt_wfwe": {
+        "merke": "dsfaf",
+        "modell": "wfwe",
+        "kilometeravstand": "131 452 KM",
+        "biltype": "sfwfw",
+        "forbruk": 0.82,
         "lane_historikk": {
-          "leon": "2026-02-02 - 2027-02-02",
-          "rewr": "2026-02-02 - 2026-02-02"
+          "Leon": "2026-02-02 - 2027-02-02",
+          "wfwe": "2026-02-02 - 2027-02-02"
         },
-        "lanes_av": "Bilen lanes av rewr. Fra dato 2026-02-02 - 2026-02-02"
+        "lanes_av": "Bilen lanes av wfwe. Fra dato 2026-02-02 - 2027-02-02"
       },
-      "periode": "2026-02-02 - 2026-02-02"
+      "periode": "2026-02-02 - 2027-02-02"
     }
   }
 }

@@ -1,20 +1,27 @@
 from utlan_bil import utlan_bil_system
 from lagring import save, load
+from ui import create_button, clear_screen, root
 
 load()
 
-while True:
-    kommando = input("Skriv 1 for registrer bil og 2 for å låne bil og 3 for å lever tilbake bil")
-    
-    match kommando:
-        case "1":
-            utlan_bil_system.registrerbil()
-            save()
-        case "2":
-            utlan_bil_system.lan_ut_bil()
-            save()
-        case "3":
-            utlan_bil_system.lever_tilbake_bil()
-            save()
-        case "4":
-            utlan_bil_system.vis_alle_ledige_biler()
+def registrer_bil():
+    clear_screen()
+    utlan_bil_system.registrerbil()
+
+def lan_bil():
+    clear_screen()
+    utlan_bil_system.lan_ut_bil()
+
+def lever_bil():
+    clear_screen()
+    utlan_bil_system.lever_tilbake_bil()
+
+def vis_bil():
+    clear_screen()
+    utlan_bil_system.vis_alle_ledige_biler()
+
+create_button(registrer_bil, "Registrer bil", 20)
+create_button(lan_bil, "Lån bil", 20)
+create_button(lever_bil, "Lever bil", 20)
+create_button(vis_bil, "Vis alle ledige biler", 20)
+root.mainloop()
