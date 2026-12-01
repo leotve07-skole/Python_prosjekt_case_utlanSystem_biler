@@ -16,3 +16,5 @@ while True:
         case "3":
             utlan_bil_system.lever_tilbake_bil()
             save()
+        case "4":
+            utlan_bil_system.vis_alle_ledige_biler()
