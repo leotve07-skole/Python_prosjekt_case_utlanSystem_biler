@@ -42,9 +42,9 @@ class Utlanbil :
         ledige = {
             reg_nr: info
             for reg_nr, info in self.registrer_bil.items()
-            if not info.get("lanes_av")
+            if info.get("lanes_av") == "Bilen er ledig og ingen laner den."
         }
-        create_text(ledige,120)
+        create_text(f"{ledige}",120)
 
     def lagre_bil(self):
         from lagring import save

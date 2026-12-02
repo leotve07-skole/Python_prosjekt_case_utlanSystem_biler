@@ -3,31 +3,15 @@
     "afdsf23": {
       "merke": "dsfaf",
       "modell": "wfwe",
-      "kilometeravstand": "131 452 KM",
+      "kilometeravstand": "131 472 KM",
       "biltype": "sfwfw",
       "forbruk": 0.82,
       "lane_historikk": {
         "Leon": "2026-02-02 - 2027-02-02",
         "wfwe": "2026-02-02 - 2027-02-02"
       },
-      "lanes_av": "Bilen lanes av wfwe. Fra dato 2026-02-02 - 2027-02-02"
+      "lanes_av": "Bilen er ledig og ingen laner den."
     }
   },
-  "lante_biler": {
-    "afdsf23": {
-      "ansatt_wfwe": {
-        "merke": "dsfaf",
-        "modell": "wfwe",
-        "kilometeravstand": "131 452 KM",
-        "biltype": "sfwfw",
-        "forbruk": 0.82,
-        "lane_historikk": {
-          "Leon": "2026-02-02 - 2027-02-02",
-          "wfwe": "2026-02-02 - 2027-02-02"
-        },
-        "lanes_av": "Bilen lanes av wfwe. Fra dato 2026-02-02 - 2027-02-02"
-      },
-      "periode": "2026-02-02 - 2027-02-02"
-    }
-  }
+  "lante_biler": {}
 }
