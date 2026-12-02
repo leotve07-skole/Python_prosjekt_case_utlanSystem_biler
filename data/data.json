@@ -10,7 +10,15 @@
         "Leon": "2026-02-02 - 2027-02-02",
         "wfwe": "2026-02-02 - 2027-02-02"
       },
-      "lanes_av": "Bilen er ledig og ingen laner den."
+      "lanes_av": ""
+    },
+    "Skriv registreringsnummer i format (AB 12345)": {
+      "merke": "Skriv merke",
+      "modell": "Skriv modell",
+      "kilometeravstand": "Skriv kilometeravstand",
+      "biltype": "Skriv biltype",
+      "forbruk": 0.58,
+      "lane_historikk": {}
     }
   },
   "lante_biler": {}

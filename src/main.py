@@ -1,6 +1,6 @@
 from utlan_bil import utlan_bil_system
-from lagring import save, load
-from ui import create_button, clear_screen, root
+from lagring import load
+from ui import create_button, clear_screen, root, tk
 
 load()
 
@@ -20,8 +20,14 @@ def vis_bil():
     clear_screen()
     utlan_bil_system.vis_alle_ledige_biler()
 
-create_button(registrer_bil, "Registrer bil", 20)
-create_button(lan_bil, "Lån bil", 20)
-create_button(lever_bil, "Lever bil", 20)
-create_button(vis_bil, "Vis alle ledige biler", 20)
+def create_menu_options():
+    clear_screen()
+    top_bar = tk.Frame(root)
+    top_bar.pack(side="top")
+    create_button(registrer_bil, "Registrer bil", parent=top_bar, side="left")
+    create_button(lan_bil, "Lån bil", width=80, parent=top_bar, side="left")
+    create_button(lever_bil, "Lever bil", width=100, parent=top_bar, side="left")
+    create_button(vis_bil, "Vis alle ledige biler", width=220, parent=top_bar, side="left")
+create_menu_options()
+
 root.mainloop()
