@@ -8,10 +8,21 @@ root.geometry("600x400")
 def create_input(width, padding, text, parent=root):
     entry = tk.Entry(parent, width=width, fg="gray", bd=3, relief="ridge", highlightthickness=1)
     entry.pack(pady=padding, anchor="center")
-    entry.bind("<FocusIn>", lambda e: entry.delete(0, "end") if entry.get() == text else None)
-    entry.bind("<FocusOut>", lambda e: entry.insert(0, text) if not entry.get() else None)
+    original_get = entry.get
+    def on_focus_in(e):
+        entry.config(highlightbackground="white", highlightcolor="white")
+        if original_get() == text:
+            entry.delete(0, "end")
+    def on_focus_out(e):
+        if not original_get():
+            entry.insert(0, text)
+        if entry.cget("highlightbackground") != "red":
+            entry.config(highlightbackground="gray", highlightcolor="gray")
+    entry.bind("<FocusIn>", on_focus_in)
+    entry.bind("<FocusOut>", on_focus_out)
     entry.insert(0, text)
-    entry.get()
+
+    entry.get = lambda: "" if original_get() == text else original_get()
 
     return entry
 

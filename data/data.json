@@ -17,7 +17,15 @@
       "modell": "Skriv modell",
       "kilometeravstand": "Skriv kilometeravstand",
       "biltype": "Skriv biltype",
-      "forbruk": 0.58,
+      "forbruk": 0.59,
+      "lane_historikk": {}
+    },
+    "Skriv registreringsnummer i format (AB 12345)Skriv registreringsnummer i format (AB 12345)": {
+      "merke": "Skriv merkeSkriv merke",
+      "modell": "Skriv modellSkriv modell",
+      "kilometeravstand": "Skriv kilometeravstandSkriv kilometeravstand",
+      "biltype": "Skriv biltypeSkriv biltype",
+      "forbruk": 0.52,
       "lane_historikk": {}
     }
   },

@@ -2,7 +2,6 @@ from utlan_bil import utlan_bil_system
 from lagring import load
 from ui import create_button, clear_screen, root, tk
 
-load()
 
 def registrer_bil():
     clear_screen()
@@ -28,6 +27,10 @@ def create_menu_options():
     create_button(lan_bil, "Lån bil", width=80, parent=top_bar, side="left")
     create_button(lever_bil, "Lever bil", width=100, parent=top_bar, side="left")
     create_button(vis_bil, "Vis alle ledige biler", width=220, parent=top_bar, side="left")
-create_menu_options()
 
-root.mainloop()
+
+
+if __name__ == "__main__":
+    load()
+    create_menu_options()
+    root.mainloop()
