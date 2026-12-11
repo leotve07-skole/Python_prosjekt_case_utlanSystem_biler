@@ -31,7 +31,7 @@ def valider_reg_nr(tekst):
     return tekst
 def lag_dato(tekst):
     tekst.replace(" ", "")
-    tekst.split(".")
-    if not len(tekst) == 3:
+    deler = tekst.split(".")
+    if not len(deler) == 3:
         raise ValueError("Dato må være i format ÅÅÅÅ.MM:DD")
-    return date(int(tekst[0]), int(tekst[1]), int(tekst[2]))
+    return date(int(deler[0]), int(deler[1]), int(deler[2]))
