@@ -22,8 +22,9 @@ def test_negativ_km_raises_value_error_bil():
 def test_negativ_km_raises_value_error_elbil():
     with  pytest.raises(ValueError): 
         elbil.beregn_kostnad(-1)
-def valider_reg_nr_fungerer():
+def test_valider_reg_nr():
     assert valider_reg_nr("AB 12345") == "AB12345"
+def test_valider_reg_nr_error():
     with pytest.raises(ValueError):
         valider_reg_nr("123")
 def test_lag_dato():
