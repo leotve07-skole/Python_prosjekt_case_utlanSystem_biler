@@ -8,9 +8,12 @@
       "forbruk": 0.82,
       "lane_historikk": {
         "Leon": "2026-02-02 - 2027-02-02",
-        "wfwe": "2026-02-02 - 2027-02-02"
+        "wfwe": "2026-02-02 - 2027-02-02",
+        "232": "2026-02-02 - 2027-02-02",
+        "wfew": "2026-02-02 - 2027-02-02",
+        "fwf": "2026-02-02 - 2027-02-02"
       },
-      "lanes_av": ""
+      "lanes_av": "Bilen lanes av fwf. Fra dato 2026-02-02 - 2027-02-02"
     },
     "Skriv registreringsnummer i format (AB 12345)": {
       "merke": "Skriv merke",
@@ -29,5 +32,24 @@
       "lane_historikk": {}
     }
   },
-  "lante_biler": {}
+  "lante_biler": {
+    "afdsf23": {
+      "ansatt_fwf": {
+        "merke": "dsfaf",
+        "modell": "wfwe",
+        "kilometeravstand": "131 472 KM",
+        "biltype": "sfwfw",
+        "forbruk": 0.82,
+        "lane_historikk": {
+          "Leon": "2026-02-02 - 2027-02-02",
+          "wfwe": "2026-02-02 - 2027-02-02",
+          "232": "2026-02-02 - 2027-02-02",
+          "wfew": "2026-02-02 - 2027-02-02",
+          "fwf": "2026-02-02 - 2027-02-02"
+        },
+        "lanes_av": "Bilen lanes av fwf. Fra dato 2026-02-02 - 2027-02-02"
+      },
+      "periode": "2026-02-02 - 2027-02-02"
+    }
+  }
 }

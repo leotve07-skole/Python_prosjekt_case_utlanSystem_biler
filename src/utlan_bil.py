@@ -3,7 +3,7 @@ from ui import create_input, create_button, create_text, root, clear_screen
 import random
 import tkinter as tk
 
-class Utlanbil :
+class Bil :
     def __init__(self):
         self.registrer_bil = {}
         self.lan_bil = {}
@@ -145,7 +145,8 @@ class Utlanbil :
         from main import create_menu_options
         clear_screen()
         create_menu_options()
-utlan_bil_system = Utlanbil()
+
+utlan_bil_system = Bil()
 
    
     
