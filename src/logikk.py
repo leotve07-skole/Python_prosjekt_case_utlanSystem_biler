@@ -1,4 +1,4 @@
-
+from datetime import date
 class Bil :
     def __init__(self, reg_nr, km_avstand):
         self.reg_nr = reg_nr
@@ -29,3 +29,9 @@ def valider_reg_nr(tekst):
     if not tekst[0:2].isalpha() or not tekst[2:].isdigit() or not len(tekst ) == 7:
         raise ValueError("Registrerings nummer må være i format AB 12345")
     return tekst
+def lag_dato(tekst):
+    tekst.replace(" ", "")
+    tekst.split(".")
+    if not len(tekst) == 3:
+        raise ValueError("Dato må være i format ÅÅÅÅ.MM:DD")
+    return date(int(tekst[0]), int(tekst[1]), int(tekst[2]))

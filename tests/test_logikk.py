@@ -1,4 +1,5 @@
-from logikk import Bil, Elbil, Varebil, valider_reg_nr
+from logikk import Bil, Elbil, Varebil, valider_reg_nr, lag_dato
+from datetime import date
 import pytest
 bil = Bil("AB 12345", 10000)
 varebil = Varebil("AB 12345", 10000)
@@ -25,3 +26,8 @@ def valider_reg_nr_fungerer():
     assert valider_reg_nr("AB 12345") == "AB12345"
     with pytest.raises(ValueError):
         valider_reg_nr("123")
+def test_lag_dato():
+    assert lag_dato("2026.12.11") == date(2026, 12, 11)
+def test_lag_dato_invalid():
+    with pytest.raises(ValueError):
+        lag_dato("2026.13.40")
