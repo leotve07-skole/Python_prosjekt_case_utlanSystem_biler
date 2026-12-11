@@ -6,14 +6,14 @@ class Bil :
     
     def beregn_kostnad(self, km):
         if km < 0:
-            raise ValueError("Kilomter kan ikke være negativ")
+            raise ValueError("Kilometer kan ikke være negativ")
         return round(km * 22)
 class Elbil(Bil):
     def __init__(self, reg_nr, km_avstand):
         super().__init__(reg_nr, km_avstand)
     def beregn_kostnad(self, km):
         if km < 0:
-            raise ValueError("Kilomter kan ikke være negativ")
+            raise ValueError("Kilometer kan ikke være negativ")
         return round(km * 9)
 
 class Varebil(Bil):
@@ -21,8 +21,11 @@ class Varebil(Bil):
         super().__init__(reg_nr, km_avstand)
     def beregn_kostnad(self, km):
         if km < 0:
-            raise ValueError("Kilomter kan ikke være negativ")
+            raise ValueError("Kilometer kan ikke være negativ")
         return round(km * 25)
    
-    
-    
+def valider_reg_nr(tekst):
+    tekst = tekst.strip().replace(" ", "")
+    if not tekst[0:2].isalpha() or not tekst[2:].isdigit() or not len(tekst ) == 7:
+        raise ValueError("Registrerings nummer må være i format AB 12345")
+    return tekst
